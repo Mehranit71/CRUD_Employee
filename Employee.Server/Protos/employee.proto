@@ -1,0 +1,35 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Employee.Grpc.Protos";
+
+service EmployeeService {
+  rpc CreateEmployee (CreateEmployeeRequest) returns (EmployeeResponse);
+  rpc GetEmployee    (GetEmployeeRequest)    returns (EmployeeResponse);
+  rpc GetAllEmployees(GetAllEmployeesRequest) returns (GetAllEmployeesResponse);
+  rpc UpdateEmployee (UpdateEmployeeRequest) returns (EmployeeResponse);
+  rpc DeleteEmployee (DeleteEmployeeRequest) returns (DeleteEmployeeResponse);
+}
+
+message Employee {
+  int64  id = 1;
+  string name = 2;
+  string family = 3;
+  string national_code = 4;
+  string birth_date = 5;
+}
+
+message CreateEmployeeRequest {
+  string name = 1;
+  string family = 2;
+  string national_code = 3;
+  string birth_date = 4;
+}
+
+message GetEmployeeRequest    { int64 id = 1; }
+message UpdateEmployeeRequest { Employee employee = 1; }
+message DeleteEmployeeRequest { int64 id = 1; }
+message GetAllEmployeesRequest {}
+
+message EmployeeResponse       { Employee employee = 1; }
+message GetAllEmployeesResponse { repeated Employee employees = 1; }
+message DeleteEmployeeResponse { bool success = 1; }
