@@ -15,8 +15,8 @@ try
     {
         Name = "Mehran",
         Family = "Mohammadi",
-        NationalCode = "0010020030",
-        BirthDate = "1370/05/12"
+        NationalCode = "0499370899",
+        BirthDate = "1398/08/04"
     });
     Console.WriteLine($"[Create] Id={created.Employee.Id}, Name={created.Employee.Name} {created.Employee.Family}");
 
