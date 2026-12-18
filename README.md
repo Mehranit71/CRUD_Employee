@@ -91,7 +91,7 @@ dotnet run
 ### خروجی نمونه
 ```text
 [Create] Id=1, Name=Mehran Mohammadi
-[Get] Id=1, NationalCode=0499370899
+[Get] Id=1, NationalCode=3214587
 [Update] Name=Mehran Updated
 [GetAll] Count=1
 [Delete] Success=True
