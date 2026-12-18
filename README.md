@@ -99,9 +99,4 @@ dotnet run
 Done.
 ```
 
-## منابع
 
-- [gRPC چیست؟](https://grpc.io/docs/what-is-grpc/)
-- [Protocol Buffers - راهنمای زبان](https://protobuf.dev/programming-guides/proto3/)
-- [ASP.NET Core gRPC](https://learn.microsoft.com/en-us/aspnet/core/grpc/)
-- [gRPC Status Codes](https://grpc.io/docs/guides/status-codes/)
